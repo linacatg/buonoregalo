@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Scherzo per Cami</title>
+<style>
+  :root{
+    --bg:#fff7fb;
+    --card:#ffffff;
+    --accent:#ffb6d5;
+    --muted:#6b6b6b;
+    --shadow: 0 8px 30px rgba(0,0,0,0.08);
+    --radius:18px;
+    --ribbon:#ffd6eb;
+  }
+  html,body{height:100%;margin:0;font-family:Inter, "Helvetica Neue", Arial, sans-serif;background:linear-gradient(180deg,#fffbff 0%, #fff7fb 100%);}
+  .wrap{min-height:100%;display:flex;align-items:center;justify-content:center;padding:32px;}
+  .card{
+    width:100%;
+    max-width:720px;
+    background:var(--card);
+    border-radius:var(--radius);
+    box-shadow:var(--shadow);
+    padding:36px;
+    position:relative;
+    overflow:hidden;
+  }
+  .card::before, .card::after{
+    content:"";
+    position:absolute;
+    border-radius:50%;
+    opacity:0.85;
+  }
+  .card::before{
+    width:260px; height:260px; background:linear-gradient(135deg,var(--ribbon),var(--accent));
+    right:-80px; top:-100px; transform:rotate(15deg);
+  }
+  .card::after{
+    width:160px; height:160px; background:linear-gradient(135deg,#fff,rgba(255,255,255,0.4));
+    left:-60px; bottom:-80px;
+  }
+  h1{font-size:30px;margin:0 0 10px 0; text-align:center; color:#222;}
+  p.lead{font-size:18px;line-height:1.6;color:var(--muted);text-align:center;margin:0 0 18px;}
+  .gift{display:flex;gap:18px;align-items:center;justify-content:center;margin:22px 0;}
+  .badge{background:linear-gradient(180deg,#ff8fc4,#ffb6d5);color:white;padding:12px 18px;border-radius:12px;font-weight:700;font-size:22px;box-shadow:0 6px 18px rgba(255,143,196,0.18);}
+  .message{background:linear-gradient(180deg, rgba(255,230,245,0.6), rgba(255,255,255,0.2));border-radius:12px;padding:18px;border:1px dashed rgba(200,100,150,0.12);font-size:17px;color:#333;line-height:1.6;}
+  .signature{display:flex;justify-content:space-between;align-items:center;margin-top:18px;gap:12px;}
+  .sig-line{flex:1;border-top:2px solid rgba(0,0,0,0.08);height:0;margin:8px 12px 0 0;}
+  .sig-label{font-size:14px;color:var(--muted);}
+  .footer{text-align:center;font-size:13px;color:#9b3b6b;margin-top:20px;}
+  @media (max-width:520px){.card{padding:20px}h1{font-size:22px}.badge{font-size:18px;padding:10px 14px}.message{font-size:15px}}
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card" role="main" aria-label="Buono scherzo per Cami">
+      <h1>Sorpresa per Cami 🎀</h1>
+      <p class="lead">Un piccolo scherzo pieno d'affetto — leggi con sorriso 💖</p>
+      <div class="gift" aria-hidden="false">
+        <div class="badge">BUONO REGALO • 200€</div>
+      </div>
+      <div class="message" id="main-text">
+        <p>
+          Ciao Cami questo é un bellissimo scherzo, purtroppo o per fortuna questo buono non è valido ma
+          goditi comunque questo pacchetto di terea, con amore tutti i presenti🩷🎀
+        </p>
+        <div class="signature" style="margin-top:14px;">
+          <div>
+            <div class="sig-label">da parte di:</div>
+            <div class="sig-line" aria-hidden="true"></div>
+          </div>
+          <div style="width:24px"></div>
+          <div>
+            <div class="sig-label">Firma:</div>
+            <div class="sig-line" aria-hidden="true"></div>
+          </div>
+        </div>
+      </div>
+      <div class="footer" role="note">NOTA: Questo è solo uno SCHERZO. Il buono NON è valido.</div>
+    </div>
+  </div>
+</body>
+</html>
